@@ -1,0 +1,11 @@
+monitor:
+  interval_seconds: 300
+  timeout_seconds: 25
+
+prefixes:
+  - prefix: "193.0.0.0/21"
+    allowed_asns: [3333]
+    allow_more_specifics: false
+  - prefix: "9.9.9.0/24"
+    allowed_asns: [19281]
+    allow_more_specifics: false
